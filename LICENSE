@@ -1,0 +1,13 @@
+# Motor Insurance Management System
+
+## Technologies Used
+- MySQL (Database)
+- SQL
+- [Your programming language, e.g., Java/Python/PHP]
+- HTML, CSS, JavaScript (if applicable)
+
+## Description
+A database management system for handling motor insurance policies, customer details, vehicle information, premium calculations, and claim records.
+
+## License
+This project is licensed under the MIT License. See the LICENSE file for details.
